@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/cucumber/godog v0.16.0
 	github.com/dave/jennifer v1.7.1
-	github.com/pb33f/libopenapi v0.43.2
+	github.com/pb33f/libopenapi v0.45.2
 	github.com/urfave/cli/v3 v3.14.0
 )
 
